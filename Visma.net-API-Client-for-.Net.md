@@ -2,7 +2,7 @@ This is an unofficial API Client for Visma.net Integrations. The library is comp
 
 ## How to install
   - Install Visma.net from the Nuget Package Manager
-  - Open "Package Management Console", select the new NuGet repository and type `Install-Package Visma.net`
+  - Open "Package Management Console", `Install-Package Visma.net`
 
 ## Examples and documentation
 
