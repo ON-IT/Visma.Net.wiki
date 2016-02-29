@@ -7,8 +7,8 @@ This is an unofficial API Client for Visma.net Integrations. The library is comp
 ## Examples and documentation
 
 Note that there are still some methods that are not async in the library. These methods, with some exceptions, will disappear before the release of v1.0.
- 1. [Connecting to Visma.net](Docs/Create connection)
- 2. [Endpoint: Customers](Docs/Customers)
+ 1. [Connecting to Visma.net](1 Create connection)
+ 2. [Endpoint: Customers](2 Customers)
  3. [Endpoint: Customer Invoice](Docs/CustomerInvoices)
  4. [Endpoint: Customer Documents](Docs/CustomerDocuments)
  5. [Endpoint: Dimensions](Docs/Dimensions) [missing]
