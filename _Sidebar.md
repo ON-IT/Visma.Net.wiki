@@ -1,4 +1,4 @@
-** Status **
+**Status**
 
 [![Build status](https://ci.appveyor.com/api/projects/status/0blvwjrcuew4phr3?svg=true)](https://ci.appveyor.com/project/omelhus/visma-net) 
 
