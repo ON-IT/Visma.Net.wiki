@@ -11,3 +11,38 @@ Note that there are still some methods that are not async in the library. These 
  2. [[Step 2: Customers|Step-2:-Managing-Customers]]
  2. [[Step 3: Customer Invoices|Step-3:-Customer-Invoices]]
 
+## Read-only with Dynamic
+
+All endpoints are available as **read-only** by using the dynamic keyword. You can find the documentation from Visma on the available endpoints at https://integration.visma.net/API-index/.
+
+### Get all entities from an endpoint
+```c#
+int contextId = 123456;
+string token = "b38e817c-d0f1-a034-b4c3-2959934a7b02";
+dynamic vismaNet = new VismaNet(contextId, token);
+var accounts = await vismaNet.Account.All();
+foreach(var account in accounts){
+  Console.WriteLine($"{account.accountCD}: {account.description}");
+}
+```
+
+### Get all entities with parameters
+Parameters that are passed to the method All(), like numberToRead in this sample, will be passed as parameters to the endpoint.
+```c#
+int contextId = 123456;
+string token = "b38e817c-d0f1-a034-b4c3-2959934a7b02";
+dynamic vismaNet = new VismaNet(contextId, token);
+var accounts = await vismaNet.Account.All(numberToRead: 5);
+foreach(var account in accounts){
+  Console.WriteLine($"{account.accountCD}: {account.description}");
+}
+```
+
+### Get a single entry
+```c#
+int contextId = 123456;
+string token = "b38e817c-d0f1-a034-b4c3-2959934a7b02";
+dynamic vismaNet = new VismaNet(contextId, token);
+var account = await vismaNet.Account.Get("1920");
+Console.WriteLine($"{account.accountCD}: {account.description}");
+```
