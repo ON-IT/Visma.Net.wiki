@@ -13,7 +13,7 @@ Note that there are still some methods that are not async in the library. These 
 
 ## Read-only with Dynamic
 
-All endpoints are available as **read-only** by using the dynamic keyword. You can find the documentation from Visma on the available endpoints at https://integration.visma.net/API-index/.
+All endpoints are available as **read-only** by using the dynamic keyword. Use the [documentation from Visma](https://integration.visma.net/API-index/) to find the available endpoints and fields.
 
 ### Get all entities from an endpoint
 ```c#
