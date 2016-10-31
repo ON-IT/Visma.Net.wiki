@@ -1,7 +1,8 @@
 ```c#
 var order = new SalesOrder
 {
-    customer = "10001"
+    customer = "10001",
+    description = "This is the order description"
 };
 order.Add(new SalesOrderLine
 {
