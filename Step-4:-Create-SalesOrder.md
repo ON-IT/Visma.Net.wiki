@@ -7,7 +7,7 @@ order.Add(new SalesOrderLine
 {
     inventory = "2",
     quantity = 5,
-    lineDescription = "Beskrivelse på linjenivå",
+    lineDescription = "Product line description",
     unitPrice = 500
 });
                     
