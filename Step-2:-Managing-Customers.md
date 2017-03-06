@@ -9,7 +9,7 @@ foreach(var customer in customers){
 }
 ```
 
-Alternatively you can use the function `ForEach` which will stream the results as soon as it starts receiving it. This function takes an Action<T> or Func<T, Task> for async/await, that will run for each item returned from the API.
+Alternatively you can use the function `ForEach` which will stream the results as soon as it starts receiving it. This function takes a callback Action<T>, or Func<T, Task> for async/await, that will run for each item returned from the API.
 
 ```cs
 await vismaNet.Customers.ForEach(customer => {
