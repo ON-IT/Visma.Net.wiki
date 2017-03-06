@@ -1,6 +1,6 @@
 ## List all customers 
 
-You can fetch all customers by using the `AllAsyncTask` method. This will download all the customers using a buffer and return them when they are all downloaded.
+You can fetch all customers by using the `All` method. This will download all the customers using a buffer and return them when they are all downloaded.
 
 ```cs
 var customers = await vismaNet.Customers.All()
