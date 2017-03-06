@@ -1,7 +1,7 @@
 ## Get all invoices for a customer
 
 ```cs
-var invoices = await vismaNet.CustomerInvoices.ForCustomerAsyncTask("10000171");
+var invoices = await vismaNet.CustomerInvoices.ForCustomer("10000171");
 Console.WriteLine($"Number of invoices: {invoices.Count}");
 foreach (var invoice in invoices)
 {
@@ -41,7 +41,7 @@ invoiceLine.subaccount[4] = "000";
 invoice.Add(invoiceLine);
 
 // Send the order to Visma.net and store the created invoice in response.
-var response = await vismaNet.CustomerInvoices.AddAsyncTask(invoice);
+var response = await vismaNet.CustomerInvoices.Add(invoice);
 
 // response will now contain all the information added to the invoice by Visma.net.
 // so we can print the created invoice number to screen
