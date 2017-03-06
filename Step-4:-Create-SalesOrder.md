@@ -12,5 +12,5 @@ order.Add(new SalesOrderLine
     unitPrice = 500
 });
                     
-await vismaNet.SalesOrder.AddAsyncTask(order);
+await vismaNet.SalesOrder.Add(order);
 ```
