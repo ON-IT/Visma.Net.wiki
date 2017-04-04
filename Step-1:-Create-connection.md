@@ -2,7 +2,7 @@
 ```cs
 var client_id = "client_id_from_visma";
 var client_secret = "client_secret_from_visma";
-var token = await VismaNet.GetTokenAsyncTask("test@visma.com", "superMegaSecretPassword!", client_id, client_secret);
+var token = await VismaNet.GetToken("test@visma.com", "superMegaSecretPassword!", client_id, client_secret);
 var contexts = await VismaNet.GetContextsForToken(token);
 foreach (var ctx in contexts)
 {
