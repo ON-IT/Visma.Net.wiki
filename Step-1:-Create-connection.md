@@ -3,7 +3,7 @@
 ```cs
 var dev_client_id = "...";
 var dev_secret = "...";
-var redirect_url = "http:localhost:44300/VismaNet/callback";
+var redirect_url = "http://localhost:44300/VismaNet/callback";
 var url = VismaNet.GetOAuthUrl(dev_client_id, redirect_url);
 Console.WriteLine($"Open this URL in your browser: {url}");
 
