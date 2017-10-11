@@ -11,6 +11,10 @@ Console.Write("Paste code from URL: ");
 var code = Console.ReadLine();
 var token = await VismaNet.GetTokenUsingOAuth(dev_client_id, dev_secret, code, redirect_url);
 var contexts = await VismaNet.GetContextsForToken(token);
+foreach (var ctx in contexts)
+{
+    Console.WriteLine($"{ctx.name}: {ctx.id}");
+}
 ```
 
 ### Create a new token and list available companies
